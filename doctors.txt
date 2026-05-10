@@ -1,0 +1,8 @@
+1,Dr. Tariq,Cardiology,03441234567,docpass1,2500.00
+2,Dr. Ayesha,Neurology,03551234567,docpass2,3000.00
+3,Dr. Salman,Dermatology,03771234567,docpass3,1500.00
+4,Dr. Farhan,Cardiology,03221112222,docpass4,3500.00
+5,Dr. Nida,Pediatrics,03332223333,docpass5,2000.00
+6,Dr. Rizwan,Orthopedics,03443334444,docpass6,2800.00
+7,Dr. Hina,Gynecology,03554445555,docpass7,4000.00
+8,Dr. Bilal,General Physician,03665556666,docpass8,1000.00

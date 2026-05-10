@@ -1,0 +1,5 @@
+101,Ali Khan,19,M,03001234567,pass123,13000
+1,101,201,,09:00,pending
+102,Sara Ahmed,22,F,03009876543,sara123,1500
+2,Sarfaraz,28,Male,03132601231,meowmeow123,0
+2,Ali Hassan,45,Male,03111234567,securepass,1500.5

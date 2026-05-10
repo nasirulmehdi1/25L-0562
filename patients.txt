@@ -1,0 +1,12 @@
+1,Syed Nasir Ul Mehdi Zaidi,19,Male,03001234567,password123,5000.00
+2,Bloodreaper,22,Male,03331234567,gamer123,10000.00
+3,Ahmed Ali,45,Male,03011234567,ahmed123,1500.50
+4,Fatima Bibi,32,Female,03021234567,fatima123,2000.00
+5,Usman Khan,28,Male,03031234567,usman123,8000.00
+6,Ayesha Tariq,55,Female,03041234567,ayesha123,350.00
+7,Kamran Akmal,40,Male,03051234567,kamran123,12000.00
+8,Zainab Abbas,26,Female,03061234567,zainab123,0.00
+9,Ali Hassan,60,Male,03071234567,hassan123,4500.00
+10,Sara Raza,35,Female,03081234567,sararaza,600.00
+11,Bilal Qureshi,50,Male,03091234567,bilal123,3000.00
+12,Hina Rabbani,29,Female,03101234567,hina1234,750.00

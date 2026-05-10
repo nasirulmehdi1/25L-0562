@@ -1,0 +1,22 @@
+﻿  Control.cpp
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(155,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1164,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1183,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1334,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1442,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1453,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1524,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1546,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1639,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1678,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1756,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1766,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1773,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1798,37): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\Control.cpp(1876,32): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Generating code
+  2 of 395 functions ( 0.5%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  PROJECTTTTT OOP.vcxproj -> D:\FAST\SEMESTER 1\PF LAB\PROJECTTTTT OOP\x64\Release\PROJECTTTTT OOP.exe
